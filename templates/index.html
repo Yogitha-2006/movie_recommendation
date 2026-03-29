@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineMatch | AI Movie Recommendations</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-animation"></div>
+    <div class="container">
+        <header>
+            <h1>Cine<span>Match</span></h1>
+            <p>Discover your next favorite movie using AI recommendations.</p>
+        </header>
+
+        <section class="search-section">
+            <div class="search-box">
+                <input type="text" id="movie-input" placeholder="Type a movie title... (e.g., Inception)" autocomplete="off">
+                <button id="search-btn">Recommend</button>
+                <div id="autocomplete-list" class="autocomplete-items"></div>
+            </div>
+            <div id="error-message" class="error hidden"></div>
+        </section>
+
+        <section class="results-section hidden" id="results-section">
+            <h2>Recommended for you</h2>
+            <div class="movies-grid" id="movies-grid">
+                <!-- Movie cards injected dynamically -->
+            </div>
+        </section>
+    </div>
+
+    <template id="movie-card-template">
+        <div class="movie-card">
+            <div class="movie-card-content">
+                <h3 class="movie-title"></h3>
+                <p class="movie-director"><span>Director:</span> <span class="director-name"></span></p>
+                <div class="movie-genres"></div>
+                <p class="movie-description"></p>
+            </div>
+        </div>
+    </template>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
